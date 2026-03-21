@@ -1,0 +1,21 @@
+.container {
+    width: 960px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.box {
+    /* color: black; */
+    background-color: pink;
+    width: 60px;
+    height: 60px;
+}
+
+.start {
+    width: 200px;
+    height: 80px;
+    border-radius: 10px;
+    background-color:aquamarine;
+    font-size: 40px;
+    font-weight: 800;
+}
